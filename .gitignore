@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# IDE/user files
+*.xcworkspace
+*.xcodeproj/xcuserdata/
+*.sln
+.idea/
+.vscode/
+
+# Unreal generated files
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+# Keep project source/assets/docs
+!**/Config/
+!**/Content/
+!**/Source/
+!**/Docs/
+!**/output/
+
+# Logs and temporary renders
+**/tmp/
+*.log
